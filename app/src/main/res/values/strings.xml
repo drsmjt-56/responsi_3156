@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MyNotes</string>
+    <string name="fab_add_note">Tambah Catatan</string>
+    <string name="about_text">Nama: John Doe\nNIM: 123456789</string>
+    <string name="save_button">Simpan</string>
+    <string name="error_empty_fields">Isi semua data catatan</string>
+</resources>
